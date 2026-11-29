@@ -468,7 +468,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "73759cd3dcf7f7baee8cea99d3e8fac3dcfac8929995c5c9021384ef89566fbe"
+hash = "b453da2f0b7acfd75d9bfb12f9dcad50211a0b25040c894f00736b913c18a339"
 metafile = true
 
 [[files]]
