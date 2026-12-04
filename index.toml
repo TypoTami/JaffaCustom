@@ -50,7 +50,7 @@ hash = "9be5af84442098443b323683ca3c8e2d942b3a6683e5e98eebf0de964d679be5"
 
 [[files]]
 file = "kubejs/server_scripts/chocorangeslurry.js"
-hash = "5d1b2a1b9478ffb57c77921851553134a1b09549ecf41e272d5c728c511f3806"
+hash = "7c2c60c48d020f74f6a8d9e693288e61019e1630aa23610f6e985f0317be3d26"
 
 [[files]]
 file = "kubejs/server_scripts/fix_precision_mechanism.js"
@@ -262,11 +262,6 @@ hash = "ea66cd2caa9bbc2adb768f142bf717e0845ba33815f828daa26b10c543dd86db"
 metafile = true
 
 [[files]]
-file = "mods/carry-on.pw.toml"
-hash = "98250d952145b18c452883997e7e675d445bfce33e9afb35bf372040c429a179"
-metafile = true
-
-[[files]]
 file = "mods/cb-multipart.pw.toml"
 hash = "87285fe8cbdea7f92729fbd52d3a665da1ef33897697c652f1707746a415c7cc"
 metafile = true
@@ -373,7 +368,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "7bd17d9aa0bd953d9848aef1ef9b3a08e49466de718acde9f020f8f495242f14"
+hash = "ab41bb6de3843a9e5267811ae7a4f705e924ca17165ef009f4461a0a42d4ee0f"
 metafile = true
 
 [[files]]
@@ -498,7 +493,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-sky.pw.toml"
-hash = "49e7c04c2085f6f7fb5edaba14b9051f687a88a1a285947c8a4551628eca4c6d"
+hash = "9730550b38c74b27a4cb8de5e9fb70e5e0e772082b6717ab7b79faf7c821db5a"
 metafile = true
 
 [[files]]
@@ -816,6 +811,11 @@ hash = "4a6b10fcafefe6fa91b804f5d16d4704cee45a0cc7a8aab2569610872e721d26"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-mekanism.pw.toml"
+hash = "828f12a754a929bf2e955cf9d0acca4cbe305f172e94c556fe9b0704bcaff7e0"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
 metafile = true
@@ -858,11 +858,6 @@ metafile = true
 [[files]]
 file = "mods/mafglib.pw.toml"
 hash = "60192f7045f05139c5c237f9329130086d36f38f4763bebb116ac916ad829129"
-metafile = true
-
-[[files]]
-file = "mods/mapsyncer-for-xaeroworldmap.pw.toml"
-hash = "fc09ad6f603a6bc743c439fb154f0e3385ffa7566fdd5f8e8c12f6d34b66bb24"
 metafile = true
 
 [[files]]
@@ -1137,7 +1132,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
+hash = "28932876d43890304505a8cfa4778861ad6648e2a7eedf6e77132513a628035d"
 metafile = true
 
 [[files]]
@@ -1163,6 +1158,11 @@ metafile = true
 [[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
+metafile = true
+
+[[files]]
+file = "mods/tabtps.pw.toml"
+hash = "f02c501f2dee26817d93712788401bb7f0240c24ef45b132c3c7efaa6599b399"
 metafile = true
 
 [[files]]

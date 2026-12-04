@@ -1,12 +1,12 @@
 name = "JaffaCustom"
 author = "TamiTech"
-version = "1.1.6-4"
+version = "1.1.6-5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a75aff40b21c440c88136ea6e737214f06acebfc308004e31dd5149c9c99a88a"
+hash = "ad4791aec26ec85fa5f870e842dafbf5a60364b4d0526e074daf0adca8271b91"
 
 [versions]
 minecraft = "1.21.1"

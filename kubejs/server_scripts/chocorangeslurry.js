@@ -118,10 +118,11 @@ ServerEvents.recipes(event => {
     event.recipes.create.mixing('minecraft:tuff', ['minecraft:cobblestone', 'minecraft:diorite', 'minecraft:andesite', 'minecraft:granite'])
 
     // Blaze Rod Recipe
-    event.recipes.create.mixing('minecraft:blaze_rod', '#forge:rods/iron').heated()
+    event.recipes.create.mixing('minecraft:blaze_rod', 'ad_astra:iron_rod').heated()
 
     // Glowstone Recipe
     event.recipes.create.crushing('minecraft:glowstone_dust', 'minecraft:torch')
+    event.recipes.mekanism.crushing('minecraft:glowstone_dust', 'minecraft:torch')
 
     // Redstone Recipe
     event.recipes.create.haunting('minecraft:redstone', 'minecraft:glowstone_dust')
