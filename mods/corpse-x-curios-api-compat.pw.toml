@@ -1,6 +1,6 @@
 name = "Corpse x Curios API Compat"
 filename = "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -368,7 +368,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "ab41bb6de3843a9e5267811ae7a4f705e924ca17165ef009f4461a0a42d4ee0f"
+hash = "7bd17d9aa0bd953d9848aef1ef9b3a08e49466de718acde9f020f8f495242f14"
 metafile = true
 
 [[files]]
@@ -577,8 +577,8 @@ hash = "7a2747b578eb1a4835f41b2b9eee137f86cb503f3121820c7d58adf7d348608c"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons.pw.toml"
-hash = "51c7ce86e61a85ec4cfbca38a0a0dcaa666920dd27897e7b5dad8cb30ff18658"
+file = "mods/distanthorizons.pw.toml"
+hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
 metafile = true
 
 [[files]]
